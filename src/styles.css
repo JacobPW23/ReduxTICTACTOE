@@ -1,0 +1,18 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.field {
+  height: 100px;
+  width: 100px;
+}
+.field-circle-bg {
+  background-color: white;
+  border-radius: 50%;
+  border: solid 4px black;
+}
+
+.field-cross-bg {
+  background-color: white;
+}
